@@ -1,0 +1,18 @@
+# Core async WebSocket / exchange library
+ccxt[pro]>=4.3.0
+
+# PostgreSQL async driver
+asyncpg>=0.29.0
+
+# ORM + async support
+SQLAlchemy[asyncio]>=2.0.0
+
+# Environment variable management
+python-dotenv>=1.0.0
+
+# Async HTTP (used internally by ccxt)
+aiohttp>=3.9.0
+
+# Testing
+pytest>=8.0.0
+pytest-asyncio>=0.23.0
